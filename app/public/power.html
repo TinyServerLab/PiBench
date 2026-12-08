@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <base href="__BASE_HREF__">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power · PiBench · TinyServerLab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2322d3a6'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' font-family='Georgia' fill='%230b0f14'%3E%CF%80%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="power-page">
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">π</div>
+      <div>
+        <div class="name">PiBench</div>
+        <div class="sub">TinyServerLab · power &amp; running cost</div>
+      </div>
+    </div>
+    <nav class="tabs">
+      <a href="./">Benchmarks</a>
+      <a href="power" class="on">Power</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="loading">Loading power data…</div>
+  </main>
+
+  <footer class="foot">
+    <span>PiBench · TinyServerLab</span>
+    <span id="updated"></span>
+  </footer>
+
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+  <script src="power.js"></script>
+</body>
+</html>
